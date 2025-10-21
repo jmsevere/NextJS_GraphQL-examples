@@ -1,0 +1,13 @@
+scalar Time
+
+type Query {
+  lastPing: Time
+}
+
+type Mutation {
+  ping: Time!
+}
+
+type Subscription {
+  pingUpdated: Time!
+}
